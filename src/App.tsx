@@ -83,7 +83,7 @@ function App() {
     }, 2500)
   }
 
-  const handleHit = (e?: React.MouseEvent | React.TouchEvent) => {
+  const handleHit = () => {
     if (!running || !targetVisible || !lastSpawnTime) return
     const now = Date.now()
     const reaction = now - lastSpawnTime
